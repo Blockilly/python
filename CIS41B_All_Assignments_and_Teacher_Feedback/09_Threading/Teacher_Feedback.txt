@@ -1,0 +1,6 @@
+Exercise Threading - Score: 35 / 40 (submitted Nov 24 at 11:06am, late)
+Attempt 1 Feedback, Nov 25 at 4:18pm
+
+The required producer/consumer concepts are implemented correctly, and the notebook usage and documentation are strong. However, the solution introduces substantial additional complexity through extra classes, queues, validation, status handling, and GUI support that are not needed to meet the assignment requirements. While these additions are documented, they make it difficult to determine whether the simpler notebook concepts were fully understood or whether the additional structure was used to compensate for uncertainty about the intended design. A more direct implementation would provide clearer evidence of understanding.
+
+- Grant Larkin

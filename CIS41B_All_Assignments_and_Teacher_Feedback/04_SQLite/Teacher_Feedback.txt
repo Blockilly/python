@@ -1,0 +1,27 @@
+Exercise SQLite - Canvas score: 23 / 30 (rubric total 38/50 scaled to 30 = 22.8)
+Graded submission: SQLiteExecutor.py (sqlite-new-agent-submission branch, commit 5e622f4)
+
+Complete: 5 / 5
+The submission provides a complete CSV-to-SQLite application with the major database and interface features in place.
+
+Scalability: 5 / 5
+The multi-module design and generalized data handling should work with different CSV files and larger applications.
+
+Robustness: 5 / 5
+The project includes careful validation, error handling, and type inference across the different components.
+
+Effective Coding: 4 / 5
+The code is technically effective, but the extra layers make the main SQL pipeline harder to follow than it needs to be.
+
+Appropriate Dunders: 3 / 5
+The evaluation does not provide enough evidence that the dunders covered in the course were used where appropriate.
+
+Notebook Usage: 6 / 10
+The submission uses the general ideas from the notebooks, but expands them into a larger framework rather than closely adapting the smaller patterns taught in class.
+
+Comments Explaining Changes: 5 / 10
+There is not enough evidence that the comments identify the notebook excerpts and clearly explain what was changed for this project.
+
+Total: 38 / 50 scaled to 30:  22.8 / 30
+
+This is a complete and technically capable project. Most of the deductions come from moving beyond the notebook patterns and not clearly documenting how the course examples were adapted.
