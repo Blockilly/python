@@ -10,6 +10,6 @@ Folders:
 - 07_Pandas_SQL: Pandas CSV -> SQLite viewer exercise (assignment PDF, submitted PandasSQLViewer.py with the 5 CSVs), teacher feedback (36/45 -> 16/20), and lessons/strategy notes
 - 08_Pandas_Numpy_Matplotlib: CO2 linear regression exercise (assignment PDF, submitted CO2Regression.py with CO2.csv), teacher feedback (26/40 -> 19.5/30), the resubmission with its feedback (final 25/30), and lessons/strategy notes
 - 09_Threading: threaded producer/consumer exercise (assignment PDF, submitted ThreadedCO2.py with CO2.csv), teacher feedback (35/40), and lessons/strategy notes
-- 10_Sockets: sockets exercise description
+- 10_Sockets: sockets client/server exercise (assignment PDF, submitted SocketCO2.py with CO2.csv), teacher feedback (38/40), and lessons/strategy notes
 
 NOTE: Not a submission package. Some archives duplicate files intentionally to preserve version history.
