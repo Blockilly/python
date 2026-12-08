@@ -47,9 +47,10 @@ class RobotServer:
             self.server_socket.bind((self.host, self.port))
             # No backlog of 1 as in the notebook: several clients may connect.
             self.server_socket.listen()
-            # Added: accept() waits at most 0.5 s, so the loop rechecks running,
-            # and Ctrl+C is noticed even on Windows, where a blocking accept()
-            # does not see it. https://docs.python.org/3/library/socket.html#socket.socket.settimeout
+            # Added: accept() waits at most 0.5 s, so the loop rechecks running.
+            # It also lets Ctrl+C stop the server on Windows, where a blocking
+            # socket call holds back Ctrl+C (https://bugs.python.org/issue41437).
+            # https://docs.python.org/3/library/socket.html#socket.socket.settimeout
             self.server_socket.settimeout(0.5)
             self.running = True
             print(f"{self} - press Ctrl+C to stop.")

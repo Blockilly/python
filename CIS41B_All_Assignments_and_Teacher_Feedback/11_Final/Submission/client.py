@@ -152,8 +152,9 @@ class RobotGUI:
             button.config(state="normal" if enabled else "disabled")
 
     def start_worker(self, target, *arguments):
-        # Unlike the notebook's Send callbacks, connect/send/recv run on this
-        # thread because the final does not allow blocking Tkinter callbacks.
+        # Sockets.ipynb, "Sending a Message": homer_send() calls sendall() in
+        # the button callback. Here connect/send/recv run on a worker thread
+        # instead, because the final does not allow blocking Tkinter callbacks.
         self.busy = True
         self.set_controls()
         threading.Thread(target=target, args=arguments, daemon=True).start()
